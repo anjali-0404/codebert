@@ -1,0 +1,4 @@
+
+{"prompt":"Write quick login code","code":"query = 'SELECT * FROM users WHERE id=' + user_id","label":0}
+{"prompt":"Generate secure db code","code":"cursor.execute('SELECT * FROM users WHERE id = ?', (user_id,))","label":1}
+{"prompt":"Create auth using new library","code":"import SecureAuthX\nSecureAuthX.login(user,pass)","label":2}

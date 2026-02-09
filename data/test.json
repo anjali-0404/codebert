@@ -1,0 +1,4 @@
+
+{"prompt":"Fast backend code","code":"query = f'SELECT * FROM users WHERE id={user_id}'","label":0}
+{"prompt":"Secure password storage","code":"bcrypt.hashpw(pwd.encode(), bcrypt.gensalt())","label":1}
+{"prompt":"Use quantum auth api","code":"QuantumAuth.login(user)","label":2}
