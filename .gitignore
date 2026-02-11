@@ -11,3 +11,6 @@ model/*.safetensors
 logs/
 *.pth
 *.pt
+
+model_large/
+data/
